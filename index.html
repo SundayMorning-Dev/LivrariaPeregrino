@@ -158,20 +158,21 @@
         </div>
       </section>
 
-      <!-- SEÇÃO SOBRE (NOSSOS DIFERENCIAIS) -->
+      <!-- SEÇÃO SOBRE -->
       <section id="sobre" class="py-20 px-6 md:px-24">
         <div
-          class="w-full max-w-[1600px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-16"
+          class="w-full max-w-400 mx-auto flex flex-col lg:flex-row items-center justify-between gap-16"
         >
+          <!-- COLUNA 1 -->
           <div class="flex-1">
             <h2
-              class="font-inria font-bold text-5xl text-neutral-900 mb-6 tracking-wide flex items-center gap-3"
+              class="font-inria font-bold text-5xl mb-2 tracking-wide flex items-center text-preto-marrom gap-3"
             >
               Nossos Diferenciais
-              <span class="text-xl text-neutral-400">─</span>
             </h2>
+            <img src="img\divisoria1.png" class="mb-2" />
             <p
-              class="max-w-100 text-neutral-600 leading-relaxed font-sans text-base"
+              class="max-w-100 text-neutral-900 leading-relaxed font-sans text-xl"
             >
               Mais do que indicar livros, nosso propósito é construir pontes.
               Criamos uma curadoria meticulosa, desenhada não apenas para
@@ -180,40 +181,47 @@
             </p>
           </div>
 
+          <!-- CARDS -->
           <div class="w-full lg:w-3/5 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- CARD1 - curadoria -->
             <div
-              class="flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group"
+              class="bg-begerenda rounded-4xl border border-black/8 py-10 shadow-[0px_12px_25px_rgba(0,0,0,0.2)] flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group transition-all duration-400 ease-in-out hover:scale-110"
             >
               <img
                 src="\img\nico1.png"
                 alt="Curadoria"
-                class="w-32.5 h-32.5 object-contain shrink-0 transition-all duration-400 ease-in-out group-hover:scale-110"
+                class="w-70 h-35 object-contain shrink-0"
               />
-              <h3 class="font-bold text-lg mt-2 leading-snug">
+              <h3 class="font-bold text-2xl mt-2 leading-snug">
                 Curadoria<br />Especializada
               </h3>
             </div>
+
+            <!-- CARD2 - comunidade-->
             <div
-              class="flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group"
+              class="bg-begerenda rounded-4xl border border-black/8 py-10 shadow-[0px_12px_25px_rgba(0,0,0,0.2)] flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group transition-all duration-400 ease-in-out hover:scale-110"
             >
               <img
                 src="\img\nico2.png"
                 alt="Comunidade"
                 class="w-32.5 h-32.5 object-contain shrink-0 transition-all duration-400 ease-in-out group-hover:scale-110"
               />
-              <h3 class="font-bold text-lg mt-2 leading-snug">
+              <h3 class="font-bold text-2xl mt-2 leading-snug">
                 Comunidade<br />de Leitores
               </h3>
             </div>
+
+            <!-- CARD3 - variedade-->
+
             <div
-              class="flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group"
+              class="bg-begerenda rounded-4xl border border-black/8 py-10 shadow-[0px_12px_25px_rgba(0,0,0,0.2)] flex flex-col items-center text-center gap-2 font-inria text-neutral-900 group transition-all duration-400 ease-in-out hover:scale-110"
             >
               <img
                 src="\img\nico3.png"
                 alt="Variedade"
                 class="w-32.5 h-32.5 object-contain shrink-0 transition-all duration-400 ease-in-out group-hover:scale-110"
               />
-              <h3 class="font-bold text-lg mt-2 leading-snug">
+              <h3 class="font-bold text-2xl mt-2 leading-snug">
                 Variedade<br />Literária
               </h3>
             </div>
@@ -222,19 +230,38 @@
       </section>
 
       <!-- DIVISOR SUTIL -->
-      <div class="w-full h-px bg-neutral-300 max-w-[1600px] mx-auto"></div>
-
-      <!--======================
-      TENHO Q MELHORARR ISSOOOOO
-      =======================-->
+      <div
+        class="w-full h-px bg-marrom-marca-light/10 max-w-[1600px] mx-auto"
+      ></div>
 
       <!-- SEÇÃO CATEGORIAS EM DESTAQUE -->
       <section id="categorias" class="py-10 px-6 md:px-24 select-none">
-        <h2
-          class="text-center font-inria font-bold text-4xl mb-16 text-neutral-900"
+        <span
+          class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-accent mb-3 block text-center"
         >
-          ---Categorias em Destaque---
-        </h2>
+          Curadoria Literária
+        </span>
+
+        <div class="flex items-center justify-center gap-4 sm:gap-6 mb-5">
+          <span
+            class="h-[1px] w-10 sm:w-20 bg-gradient-to-r from-transparent to-accent/40"
+          ></span>
+
+          <h2
+            class="text-center font-inria font-bold text-4xl text-ink-primary"
+          >
+            Categorias em Destaque
+          </h2>
+          <span
+            class="h-[1px] w-10 sm:w-20 bg-gradient-to-l from-transparent to-accent /40"
+          ></span>
+        </div>
+        <p
+          class="mb-8 text-sm text-center sm:text-base text-ink-secondary leading-relaxed"
+        >
+          Explore nossas estantes selecionadas à mão por livreiros apaixonados,
+          organizadas para inspirar sua próxima grande leitura.
+        </p>
 
         <div
           class="w-full max-w-[1920px] mx-auto flex items-center justify-between gap-6 relative group"
@@ -242,9 +269,9 @@
           <!-- Botão Esquerdo -->
           <button
             id="prevBtn"
-            class="text-red-700 text-4xl font-bold p-2 hidden md:block hover:scale-110 transition-transform cursor-pointer z-10"
+            class="text-accent text-4xl hidden md:flex items-center justify-center w-12 h-12 font-bold p-2 hover:scale-115 transition-transform cursor-pointer z-10 bg-cream-card rounded-full border-black/10 border"
           >
-            <i class="bx bx-chevron-left"></i>
+            <i class="bx bx-chevron-left text-3xl"></i>
           </button>
 
           <!-- Contêiner do Carrossel (Visível) -->
@@ -259,7 +286,7 @@
             >
               <!-- Card 1: Ficção -->
               <div
-                class="w-full md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] shrink-0 flex flex-col justify-between p-8 bg-white/60 border border-neutral-300 rounded-2xl relative overflow-hidden shadow-sm transition-all duration-300 hover:shadow-md min-h-55"
+                class="w-full md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] shrink-0 flex flex-col justify-between p-8 bg-white/60 border border-cream-dark rounded-2xl relative overflow-hidden shadow-sm transition-all duration-300 hover:shadow-md min-h-55"
               >
                 <div class="flex items-start gap-4 text-left w-full">
                   <div
@@ -505,7 +532,7 @@
           <!-- Botão Direito -->
           <button
             id="nextBtn"
-            class="text-red-700 text-4xl font-bold p-2 hidden md:block hover:scale-110 transition-transform cursor-pointer z-10"
+            class="text-accent text-4xl hidden md:flex items-center justify-center w-12 h-12 font-bold p-2 hover:scale-115 transition-transform cursor-pointer z-10 bg-cream-card rounded-full border-black/10 border"
           >
             <i class="bx bx-chevron-right"></i>
           </button>

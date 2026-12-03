@@ -22,12 +22,35 @@
   --color-bege-claro-soft: #f2e6cd;
   --color-vermelho-vivo: #98211e;
   --color-bgBege: #f4eae1;
+  --color-begerenda: #f4f1e9;
   --color-nana-escuro: #2d2d2d;
   --color-marrom-marca: #351d14;
+  --color-preto-marrom: #2d1c15;
+
+  /* Fundos e Superfícies (Tons de Bege/Creme) */
+  --color-cream-bg: #f4eae1; /* antigo bgBege (fundo principal) */
+  --color-cream-card: #f4f1e9; /* antigo begerenda (cards/superfícies) */
+  --color-cream-accent: #f2e6cd; /* antigo bege-claro-soft (destaques suaves/tags) */
+  --color-cream-dark: #e8dfd3;
+
+  /* Marca (Tons de Marrom) */
+  --color-brand: #351d14; /* antigo marrom-marca (principal) */
+  --color-brand-light: #7d5a3e; /* antigo marrom-marca-light (detalhes/bordas) */
+
+  /* Destaque e Ação (Tons de Vermelho/Grená) */
+  --color-accent: #892624; /* antigo vermelho-grena (botões/ornamentos) */
+  --color-accent-hover: #98211e; /* antigo vermelho-vivo (hover/destaque intenso) */
+
+  /* Tipografia / Textos */
+  --color-ink-primary: #2d1c15; /* antigo preto-marrom (títulos/texto principal) */
+  --color-ink-secondary: #2d2d2d; /* antigo nana-escuro (textos secundários/apoio) */
+
   --animate-subir-suave: subirSuave 0.8s ease-out forwards;
 }
 
 :root {
+  --color-preto-marrom: #2d1c15;
+  --color-begerenda: #f4f1e9;
   --color-marrom-marca: #351d14;
   --color-vermelho-grena: #892624;
   --color-marrom-marca-light: #7d5a3e;
@@ -36,6 +59,7 @@
   --color-bgBege: #f4eae1;
   --color-nana-escuro: #2d2d2d;
   --color-marrom-marca: #351d14;
+  --color-cream-dark: #e8dfd3;
 }
 
 @keyframes subirSuave {
