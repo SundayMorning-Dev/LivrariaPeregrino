@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Geist+Pixel:ELSH@0..100&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+@utility text-stroke {
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: #351d14; /* Cor brand-dark ou qualquer outra */
+}
+
+@utility container-secao {
+  @apply w-full max-w-[1600px] px-8 py-[0];
+}
+
+@theme {
+  --color-marrom-marca: #351d14;
+  --color-vermelho-grena: #892624;
+  --color-marrom-marca-light: #7d5a3e;
+  --color-bege-claro-soft: #f2e6cd;
+  --color-vermelho-vivo: #98211e;
+  --color-bgBege: #f4eae1;
+  --color-nana-escuro: #2d2d2d;
+  --color-marrom-marca: #351d14;
+
+  --font-sans: "Nunito", sans-serif;
+  --font-inria: "Inria Serif", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-gelasio: "Gelasio", serif;
+
+  --animate-subir-suave: subirSuave 0.8s ease-out forwards;
+}
+
+@keyframes subirSuave {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
